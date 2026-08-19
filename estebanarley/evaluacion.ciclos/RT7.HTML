@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let velocidad = Number(prompt("Digite la velocidad:"));
+        let resultado = "";
+
+        while (velocidad >= 0) {
+            if (velocidad <= 40) {
+                resultado = "Velocidad baja";
+            } else if (velocidad <= 80) {
+                resultado = "Velocidad normal";
+            } else if (velocidad <= 100) {
+                resultado = "Velocidad alta";
+            } else {
+                resultado = "Exceso de velocidad";
+            }
+
+            break;
+        }
+
+        alert(resultado);
+    </script>
+</body>
+
+</html>

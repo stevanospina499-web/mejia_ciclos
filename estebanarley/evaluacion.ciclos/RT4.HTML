@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let compra = Number(prompt("Digite el valor de la compra:"));
+        let descuento;
+
+        if (compra < 100000) {
+            descuento = 0;
+        } else if (compra < 300000) {
+            descuento = compra * 0.10;
+        } else {
+            descuento = compra * 0.20;
+        }
+
+        let total = compra - descuento;
+
+        alert("Descuento: $" + descuento +
+            "\nTotal a pagar: $" + total);
+    </script>
+</body>
+
+</html>

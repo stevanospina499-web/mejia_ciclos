@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let numero = 1;
+        let pares = 0;
+        let impares = 0;
+
+        while (numero != 0) {
+            numero = Number(prompt("Digite un número:"));
+
+            if (numero != 0) {
+                if (numero % 2 == 0) {
+                    pares++;
+                } else {
+                    impares++;
+                }
+            }
+        }
+
+        alert("Pares: " + pares +
+            "\nImpares: " + impares);
+
+    </script>
+</body>
+
+</html>
